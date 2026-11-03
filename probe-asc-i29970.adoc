@@ -1,3 +1,0 @@
-= Probe
-
-Hello CSS test
