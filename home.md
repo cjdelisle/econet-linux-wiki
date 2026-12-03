@@ -2,7 +2,7 @@
 title: EcoNet Linux
 description: A project to port mainline Linux to EcoNet MIPS devices
 published: true
-date: 2026-09-18T17:54:28.027Z
+date: 2026-12-03T21:04:18.367Z
 tags: 
 editor: markdown
 dateCreated: 2025-03-18T22:17:18.480Z
@@ -30,8 +30,8 @@ See: [Hardware](/hardware)
   * :white_check_mark: USB 2.0 support in OpenWRT
   * :white_check_mark: PCIe (Wifi) support in OpenWRT
   * :white_check_mark: Basic Ethernet Support
-  * :question: DSA Ethernet Switch Support
-  * :x: xPON (Fiber) Support (EN7521 & EN7526)
+  * :soon: DSA Ethernet Switch Support
+  * :soon: xPON (Fiber) Support (EN7521 & EN7526)
   * :x: xDSL Support (EN7512 & EN7513)
 * **[EN751627](/hardware/EN751627)** (EN7516, EN7527)
   * :white_check_mark: Ability to boot to a console
@@ -47,11 +47,18 @@ See: [Hardware](/hardware)
   * Airoha ARM devices which are similar to EcoNet and also documented here
 ### Current Open Patches and Pull Requests
 * **OpenWrt**
-  * [Switch to upstream PCI implementation](https://github.com/openwrt/openwrt/pull/24504)
+  * [DSA Switch Support](https://github.com/openwrt/openwrt/pull/25330)
+  * [Pinmux and I2C controller](https://github.com/openwrt/openwrt/pull/26794)
+  * [GPON Support](https://github.com/openwrt/openwrt/pull/27122) (:exclamation:)
 * **Linux Kernel**
-  * [PCIe Support](https://patchwork.kernel.org/project/linux-mips/list/?series=1094864) v7
-  * [Timer support for EN751627/EN7528](https://lore.kernel.org/linux-mips/20260528140046.2897674-1-cjd@cjdns.fr/) v6
-  * [USB PHY](https://patchwork.kernel.org/project/linux-mips/list/?series=1096650&state=*)
+  * [I2C Support](https://lore.kernel.org/linux-i2c/20261119164040.2400580-1-cjd@cjdns.fr/)
+  * [Timer support for EN751627/EN7528](https://lore.kernel.org/linux-mips/20261117095117.173316-1-cjd@cjdns.fr/) v12
+  * [DSA Switch Support for EN751221](https://lore.kernel.org/netdev/20261029184202.1859843-1-cjd@cjdns.fr/) v4
+  * [Exclude 10/100 PHY in MT7530 GPHY (to prevent collision)](https://lore.kernel.org/netdev/20260918161156.377822-1-cjd@cjdns.fr/)
+  * [Add EcoNet EN751221 SoC GPHY](https://lore.kernel.org/netdev/20260825193456.1823985-1-cjd@cjdns.fr/) (depends on [net: phy: mediatek: add driver for EcoNet Fast Ethernet SoC PHYs](https://lore.kernel.org/netdev/20260708102341.53919-1-ansuelsmth@gmail.com/), needs update
+  * [Add EcoNet EN751221 SoC FEPHY](https://lore.kernel.org/netdev/20260825180421.1804729-1-cjd@cjdns.fr/)
+  * [PCIe Support](https://lore.kernel.org/linux-mips/20260702150704.265282-1-cjd@cjdns.fr/) v11
+  * [USB PHY](https://lore.kernel.org/linux-mips/20260518141343.401555-1-cjd@cjdns.fr/)
 ## What are EcoNet SoCs?
 EcoNet chips are used in DSL and XPON CPE. They are MIPS, and come from the TrendChip TC3162 heritage. They mostly fall into three categories:
 * [EN751221](/hardware/EN751221) based on 34Kc with a custom interrupt controller, and
