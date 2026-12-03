@@ -2,7 +2,7 @@
 title: EcoNet Linux
 description: A project to port mainline Linux to EcoNet MIPS devices
 published: true
-date: 2026-12-03T21:04:18.367Z
+date: 2026-12-03T21:28:08.753Z
 tags: 
 editor: markdown
 dateCreated: 2025-03-18T22:17:18.480Z
@@ -57,7 +57,6 @@ See: [Hardware](/hardware)
   * [Exclude 10/100 PHY in MT7530 GPHY (to prevent collision)](https://lore.kernel.org/netdev/20260918161156.377822-1-cjd@cjdns.fr/)
   * [Add EcoNet EN751221 SoC GPHY](https://lore.kernel.org/netdev/20260825193456.1823985-1-cjd@cjdns.fr/) (depends on [net: phy: mediatek: add driver for EcoNet Fast Ethernet SoC PHYs](https://lore.kernel.org/netdev/20260708102341.53919-1-ansuelsmth@gmail.com/), needs update
   * [Add EcoNet EN751221 SoC FEPHY](https://lore.kernel.org/netdev/20260825180421.1804729-1-cjd@cjdns.fr/)
-  * [PCIe Support](https://lore.kernel.org/linux-mips/20260702150704.265282-1-cjd@cjdns.fr/) v11
   * [USB PHY](https://lore.kernel.org/linux-mips/20260518141343.401555-1-cjd@cjdns.fr/)
 ## What are EcoNet SoCs?
 EcoNet chips are used in DSL and XPON CPE. They are MIPS, and come from the TrendChip TC3162 heritage. They mostly fall into three categories:
