@@ -2,7 +2,7 @@
 title: EcoNet Linux
 description: A project to port mainline Linux to EcoNet MIPS devices
 published: true
-date: 2026-12-03T21:28:08.753Z
+date: 2026-12-04T22:24:49.938Z
 tags: 
 editor: markdown
 dateCreated: 2025-03-18T22:17:18.480Z
@@ -52,7 +52,7 @@ See: [Hardware](/hardware)
   * [GPON Support](https://github.com/openwrt/openwrt/pull/27122) (:exclamation:)
 * **Linux Kernel**
   * [I2C Support](https://lore.kernel.org/linux-i2c/20261119164040.2400580-1-cjd@cjdns.fr/)
-  * [Timer support for EN751627/EN7528](https://lore.kernel.org/linux-mips/20261117095117.173316-1-cjd@cjdns.fr/) v12
+  * [Timer support for EN751627/EN7528](https://lore.kernel.org/linux-mips/20261204222334.1085123-1-cjd@cjdns.fr/) v12 RESEND
   * [DSA Switch Support for EN751221](https://lore.kernel.org/netdev/20261029184202.1859843-1-cjd@cjdns.fr/) v4
   * [Exclude 10/100 PHY in MT7530 GPHY (to prevent collision)](https://lore.kernel.org/netdev/20260918161156.377822-1-cjd@cjdns.fr/)
   * [Add EcoNet EN751221 SoC GPHY](https://lore.kernel.org/netdev/20260825193456.1823985-1-cjd@cjdns.fr/) (depends on [net: phy: mediatek: add driver for EcoNet Fast Ethernet SoC PHYs](https://lore.kernel.org/netdev/20260708102341.53919-1-ansuelsmth@gmail.com/), needs update
