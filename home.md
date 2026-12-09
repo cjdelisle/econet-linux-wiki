@@ -2,7 +2,7 @@
 title: EcoNet Linux
 description: A project to port mainline Linux to EcoNet MIPS devices
 published: true
-date: 2026-12-04T22:24:49.938Z
+date: 2026-12-09T09:36:02.583Z
 tags: 
 editor: markdown
 dateCreated: 2025-03-18T22:17:18.480Z
@@ -22,6 +22,10 @@ This project is supported by **[NGI Zero Core](https://nlnet.nl/core/)**, a Hori
 
 **Check the [Project Plan](/plan) to see what's coming soon :rocket:**
 </center>
+
+## Registrations
+
+Due to a wave of spam, registrations are currently closed. If you would like an account, please contact cjd on the OpenWrt forum.
 
 ## EcoNet Linux Support Status
 See: [Hardware](/hardware)
